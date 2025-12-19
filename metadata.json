@@ -1,0 +1,7 @@
+{
+  "name": "Love Pond Installation",
+  "description": "Interactive installation where making a heart gesture creates floating memories in a pond.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
